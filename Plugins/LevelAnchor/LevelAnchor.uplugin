@@ -1,0 +1,23 @@
+{
+  "FileVersion": 3,
+  "Version": 8,
+  "VersionName": "1.4.2",
+  "FriendlyName": "Level Anchor",
+  "Description": "Place a world-space anchor in the level viewport. Move selected models to the anchor or snap it to their center.",
+  "Category": "Editor",
+  "EnabledByDefault": true,
+  "CanContainContent": false,
+  "Modules": [
+    {
+      "Name": "LevelAnchor",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "LocalizationTargets": [
+    {
+      "Name": "LevelAnchor",
+      "LoadingPolicy": "Editor"
+    }
+  ]
+}

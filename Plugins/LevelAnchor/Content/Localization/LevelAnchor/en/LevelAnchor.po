@@ -1,0 +1,148 @@
+﻿# LevelAnchor English translation.
+# Fill out your copyright notice in the Description page of Project Settings.
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: LevelAnchor\n"
+"POT-Creation-Date: 2026-12-03 23:52\n"
+"PO-Revision-Date: 2026-12-03 23:52\n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Key:	MarkerColor
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorColor.cpp(38)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorColor.cpp(38)
+msgctxt "LevelAnchorColor,MarkerColor"
+msgid "Anchor Color"
+msgstr "Anchor Color"
+
+#. Key:	PickColor
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorColor.cpp(42)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorColor.cpp(42)
+msgctxt "LevelAnchorColor,PickColor"
+msgid "Choose the anchor color in the viewport."
+msgstr "Choose the anchor color in the viewport."
+
+#. Key:	ResetColor
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorColor.cpp(53)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorColor.cpp(53)
+msgctxt "LevelAnchorColor,ResetColor"
+msgid "Restore Gold"
+msgstr "Restore Gold"
+
+#. Key:	SetAtClickHint
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(100)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(100)
+msgctxt "LevelAnchor,SetAtClickHint"
+msgid "Move the anchor to the world position where you opened this menu."
+msgstr "Move the anchor to the world position where you opened this menu."
+
+#. Key:	PanelTitle
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(132)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(132)
+msgctxt "LevelAnchor,PanelTitle"
+msgid "Level Anchor"
+msgstr "Level Anchor"
+
+#. Key:	OpenPanelHint
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(173)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(173)
+msgctxt "LevelAnchor,OpenPanelHint"
+msgid "Edit the anchor's world coordinates and align it with selected models."
+msgstr "Edit the anchor's world coordinates and align it with selected models."
+
+#. Key:	WorldPosition
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(191)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(191)
+msgctxt "LevelAnchor,WorldPosition"
+msgid "Anchor World Coordinates (cm)"
+msgstr "Anchor World Coordinates (cm)"
+
+#. Key:	ResetAnchor
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(207)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(207)
+msgctxt "LevelAnchor,ResetAnchor"
+msgid "Reset to World Origin"
+msgstr "Reset to World Origin"
+
+#. Key:	CommandCategory
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(32)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(32)
+msgctxt "LevelAnchor,CommandCategory"
+msgid "Level Anchor"
+msgstr "Level Anchor"
+
+#. Key:	PlaceAnchorAtCursor
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(41)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(41)
+msgctxt "UICommands.LevelAnchor,PlaceAnchorAtCursor"
+msgid "Pick in Viewport"
+msgstr "Pick in Viewport"
+
+#. Key:	PlaceAnchorAtCursor_ToolTip
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(41)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(41)
+msgctxt "UICommands.LevelAnchor,PlaceAnchorAtCursor_ToolTip"
+msgid "Place the anchor at the point under the cursor in the level viewport."
+msgstr "Place the anchor at the point under the cursor in the level viewport."
+
+#. Key:	MoveModelsToAnchor
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(42)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(42)
+msgctxt "UICommands.LevelAnchor,MoveModelsToAnchor"
+msgid "Move Models to Anchor"
+msgstr "Move Models to Anchor"
+
+#. Key:	MoveModelsToAnchor_ToolTip
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(42)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(42)
+msgctxt "UICommands.LevelAnchor,MoveModelsToAnchor_ToolTip"
+msgid "Move the center of the selected models to the anchor and keep their relative positions."
+msgstr "Move the center of the selected models to the anchor and keep their relative positions."
+
+#. Key:	MoveAnchorToModelCenter
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(43)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(43)
+msgctxt "UICommands.LevelAnchor,MoveAnchorToModelCenter"
+msgid "Move Anchor to Model Center"
+msgstr "Move Anchor to Model Center"
+
+#. Key:	MoveAnchorToModelCenter_ToolTip
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(43)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(43)
+msgctxt "UICommands.LevelAnchor,MoveAnchorToModelCenter_ToolTip"
+msgid "Place the anchor at the center of the selected models."
+msgstr "Place the anchor at the center of the selected models."
+
+#. Key:	CommandTooltip
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(82)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(82)
+msgctxt "LevelAnchor,CommandTooltip"
+msgid "{0}\n{1}"
+msgstr "{0}\n{1}"
+
+#. Key:	SetAtClick
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(99)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorModule.cpp(99)
+msgctxt "LevelAnchor,SetAtClick"
+msgid "Set Anchor Here"
+msgstr "Set Anchor Here"
+
+#. Key:	SetAnchor
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorOperations.cpp(245)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorOperations.cpp(245)
+msgctxt "LevelAnchor,SetAnchor"
+msgid "Set Level Anchor"
+msgstr "Set Level Anchor"
+
+#. Key:	MoveModels
+#. SourceLocation:	Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorOperations.cpp(286)
+#: Plugins/LevelAnchor/Source/LevelAnchor/Private/LevelAnchorOperations.cpp(286)
+msgctxt "LevelAnchor,MoveModels"
+msgid "Move Models to Level Anchor"
+msgstr "Move Models to Level Anchor"
+
